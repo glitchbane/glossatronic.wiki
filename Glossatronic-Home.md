@@ -6,3 +6,5 @@ An open source project to support creation of domain-specific glossaries where t
 [[Functional Specs]]
 
 [[Data Model]]
+
+[[AWS Deployment Architecture]]
